@@ -1,0 +1,11 @@
+# Quantum Frame-Blind Differential Sensing
+> Local signed metrology with known site axes and an arbitrary collective output rotation.
+
+- [Overview and procedure](README.md): main results and the cyclic three-spin receiver.
+- [Model](science/model.md): fixed forward calls, known transmitter axes, invariant output, and regular local Fisher information.
+- [Geometry theorem](science/geometry.md): geometric-median bound, exact antipodal saturation, and the minimum number of median-vector helper sensors.
+- [Three-spin receiver](science/trine.md): exact optimal Fisher information 7, matching benchmark 3, implementation and independent-group result.
+- [Frame stability](science/stability.md): strict finite gap and recovery of the leading constant for one stable frame.
+- [Learning route](learning/README.md): selected anchor and common study path through 30 milestones.
+- [Related work](references/RELATED_WORK.md): provenance of the representation methods and cyclic measurement primitive.
+- [Verification](verification/README.md): deterministic finite numerical checks and their scope.
