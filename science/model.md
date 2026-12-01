@@ -18,7 +18,7 @@ A dark outcome can carry second-order information about the magnitude. The attai
 
 ## Invariant measurements
 
-Average every effect over the normalized Haar measure of $`V`$. The replacement gives the same law for any strategy with rotation-independent probabilities. Thus it is enough to optimize effects commuting with each $`V^{\otimes N}`$. They also commute with every operator in the collective algebra $`\mathcal A=\operatorname{span}\{V^{\otimes N}:V\in SU(2)\}`$. With a bypass ancilla, the same argument replaces the representation by $`V^{\otimes N}\otimes I`$.
+Average every effect over the normalized Haar measure of $`V`$. The replacement gives the same law for any strategy with rotation-independent probabilities. Thus it is enough to optimize effects commuting with each $`V^{\otimes N}`$. They also commute with every operator in the collective algebra $`\mathcal A=\mathrm{span}\{V^{\otimes N}:V\in SU(2)\}`$. With a bypass ancilla, the same argument replaces the representation by $`V^{\otimes N}\otimes I`$.
 
 The spin decomposition behind the algebra is $`\bigoplus_J \mathcal V_J\otimes\mathcal M_J`$. The rotation acts on the spin irrep $`\mathcal V_J`$. Invariant measurements can read the irrep label and act on the multiplicity $`\mathcal M_J`$. The full collective algebra acts on the spin factors and is identity on multiplicities. This distinction explains how the receiver can see relational information even when each spin separately arrives in an unknown frame.
 

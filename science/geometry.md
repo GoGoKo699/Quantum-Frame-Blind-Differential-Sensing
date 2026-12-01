@@ -18,7 +18,7 @@ The criterion also gives an exact slot count. If the experiment can add slots wi
 
 Write $`K=\sum_j h_j\cdot\sigma_j/2`$. Fix a probe and effects whose outcome probabilities are independent of the common rotation throughout the local parameter interval. Haar averaging the effects leaves these probabilities unchanged and gives invariant effects. With a retained ancilla $`R`$, they commute with $`V^{\otimes N}\otimes I_R`$ for every $`V\in SU(2)`$.
 
-The Hermitian operators in the complex span of $`\{V^{\otimes N}:V\in SU(2)\}`$ form a real linear space $`\mathcal A_{\rm sa}`$. Every $`B\in\mathcal A_{\rm sa}`$ commutes with the invariant effects after tensoring with $`I_R`$. At the working point $`\theta=0`$, an outcome with effect $`E`$ and input state $`\rho`$ has derivative $`i\operatorname{Tr}(\rho[K\otimes I_R,E])`$. Subtracting such a $`B`$ from $`K`$ leaves the derivative and initial probability unchanged. The same first-derivative bound holds for a binary or multivalued readout. In particular,
+The Hermitian operators in the complex span of $`\{V^{\otimes N}:V\in SU(2)\}`$ form a real linear space $`\mathcal A_{\rm sa}`$. Every $`B\in\mathcal A_{\rm sa}`$ commutes with the invariant effects after tensoring with $`I_R`$. At the working point $`\theta=0`$, an outcome with effect $`E`$ and input state $`\rho`$ has derivative $`i\mathrm{Tr}(\rho[K\otimes I_R,E])`$. Subtracting such a $`B`$ from $`K`$ leaves the derivative and initial probability unchanged. The same first-derivative bound holds for a binary or multivalued readout. In particular,
 
 ```math
 F(0)\le 4\inf_{B\in\mathcal A_{\rm sa}}\lVert K-B\rVert_{\rm op}^2.
@@ -30,7 +30,7 @@ The collective linear operator $`B_x=\sum_j x\cdot\sigma_j/2`$ belongs to $`\mat
 
 ## Why equality requires antipodal partners
 
-Assume $`L\gt 0`$. Since subtracting $`B_x`$ does not change the distance to $`\mathcal A_{\rm sa}`$, equality in the geometric-median bound requires $`\operatorname{dist}_{\rm op}(K_x,\mathcal A_{\rm sa})=L/2`$. Finite-dimensional norm duality gives a Hermitian witness $`W`$ with $`\lVert W\rVert_1=1`$, $`\operatorname{Tr}(WB)=0`$ for all $`B\in\mathcal A_{\rm sa}`$, and $`\operatorname{Tr}(WK_x)=L/2`$. One can obtain this witness by taking a supporting functional for the image of $`K_x`$ in the normed quotient by $`\mathcal A_{\rm sa}`$ and pulling it back to the full Hermitian space.
+Assume $`L\gt 0`$. Since subtracting $`B_x`$ does not change the distance to $`\mathcal A_{\rm sa}`$, equality in the geometric-median bound requires $`\mathrm{dist}_{\rm op}(K_x,\mathcal A_{\rm sa})=L/2`$. Finite-dimensional norm duality gives a Hermitian witness $`W`$ with $`\lVert W\rVert_1=1`$, $`\mathrm{Tr}(WB)=0`$ for all $`B\in\mathcal A_{\rm sa}`$, and $`\mathrm{Tr}(WK_x)=L/2`$. One can obtain this witness by taking a supporting functional for the image of $`K_x`$ in the normed quotient by $`\mathcal A_{\rm sa}`$ and pulling it back to the full Hermitian space.
 
 The identity is in $`\mathcal A_{\rm sa}`$, so the positive and negative parts of $`W`$ each have trace $`1/2`$. Normalize them to states $`\rho_+`$ and $`\rho_-`$. The top and bottom bounds on $`K_x`$ force $`\rho_+`$ to be supported in the largest-eigenvalue space and $`\rho_-`$ in the smallest-eigenvalue space. Their expectations agree on every collective rotation because the collective rotations and their adjoints have the same Hermitian span after taking real and imaginary parts.
 
@@ -43,7 +43,7 @@ P_+(a,b)Q_+(a,b)=P_-(a,b)Q_-(a,b),
 \qquad
 P_\pm=\prod_{h_j\ne x}(a\pm i b\cdot n_j),
 \qquad
-Q_\pm=\operatorname{Tr}(\tau_\pm V^{\otimes z}).
+Q_\pm=\mathrm{Tr}(\tau_\pm V^{\otimes z}).
 ```
 
 Both sides are homogeneous of degree $`N`$, so the equality on the real unit sphere is a polynomial identity. Each $`Q_\pm`$ is homogeneous of degree $`z`$ and takes value $`1`$ at $`(a,b)=(1,0)`$. The factors of $`P_\pm`$ are monic linear polynomials in $`a`$, and a factor indexed by $`n`$ in $`P_+`$ matches one indexed by $`-n`$ in $`P_-`$. Cancel the shared factors. The remaining products are coprime and each has degree $`u`$. Unique factorization implies the remaining product from $`P_+`$ divides $`Q_-`$, and the one from $`P_-`$ divides $`Q_+`$. Therefore $`z\ge u`$. If this fails, the operator-norm distance is strictly less than $`L/2`$, giving a strict upper bound independent of the size of any retained ancilla.
