@@ -8,11 +8,11 @@ The first 12 milestones build one complete sensing round from a single calibrate
 
 **Central question.** What mathematical object describes the response of one spin to a signed signal?
 
-**Understanding target.** Read the direction and magnitude from $`h_j\cdot\sigma/2»$ and its two eigenvalues. Identify the sign convention in the evolution operator.
+**Understanding target.** Read the direction and magnitude from $`h_j\cdot\sigma/2`$ and its two eigenvalues. Identify the sign convention in the evolution operator.
 
 **Dependencies and story role.** Start with the single calibrated sensing operation.
 
-**Conceptual connection.** The project treats the $`h_j»$ as known controls and the scalar $`\theta»$ as the parameter to estimate.
+**Conceptual connection.** The project treats the $`h_j`$ as known controls and the scalar $`\theta`$ as the parameter to estimate.
 
 **Sources.** [Model](../science/model.md)
 
@@ -56,7 +56,7 @@ The first 12 milestones build one complete sensing round from a single calibrate
 
 **Central question.** What kind of local information distinguishes two opposite small signals?
 
-**Understanding target.** Evaluate $`\sum_x[p'_x(0)]^2/p_x(0)»$ on positive-probability outcomes. Explain why a dark outcome of order $`\theta^2»$ does not by itself identify the sign.
+**Understanding target.** Evaluate $`\sum_x[p'_x(0)]^2/p_x(0)`$ on positive-probability outcomes. Explain why a dark outcome of order $`\theta^2`$ does not by itself identify the sign.
 
 **Dependencies and story role.** Uses the derivatives of M04 to set the statistical objective.
 
@@ -74,7 +74,7 @@ The first 12 milestones build one complete sensing round from a single calibrate
 
 **Conceptual connection.** A single collective average preserves relative degrees of freedom across sites. Site-wise independent averaging imposes a different restriction.
 
-**Sources.** [Model](../science/model.md) · [Review bridge](BARTLETT_RUDOLPH_SPEKKENS_BRIDGE.md)
+**Sources.** [Model](../science/model.md#invariant-measurements) · [Review bridge](BARTLETT_RUDOLPH_SPEKKENS_BRIDGE.md)
 
 ### M07 The invariant measurement algebra
 
@@ -86,7 +86,7 @@ The first 12 milestones build one complete sensing round from a single calibrate
 
 **Conceptual connection.** The two algebras separate transformations invisible to invariant readouts from operations the receiver may use.
 
-**Sources.** [Model](../science/model.md) · [Review bridge](BARTLETT_RUDOLPH_SPEKKENS_BRIDGE.md)
+**Sources.** [Model](../science/model.md#invariant-measurements) · [Review bridge](BARTLETT_RUDOLPH_SPEKKENS_BRIDGE.md)
 
 ### M08 SWAP reads relative spin
 
@@ -110,7 +110,7 @@ The first 12 milestones build one complete sensing round from a single calibrate
 
 **Conceptual connection.** The collective rotation acts on each representation space, leaving its multiplicity as a place for invariant observables.
 
-**Sources.** [Model](../science/model.md) · [Review bridge](BARTLETT_RUDOLPH_SPEKKENS_BRIDGE.md)
+**Sources.** [Model](../science/model.md#invariant-measurements) · [Review bridge](BARTLETT_RUDOLPH_SPEKKENS_BRIDGE.md)
 
 ### M10 Spectral diameter and sensitivity
 
@@ -134,7 +134,7 @@ The first 12 milestones build one complete sensing round from a single calibrate
 
 **Conceptual connection.** One may subtract a suitable operator before taking the spectral bound. The subtraction is a proof operation.
 
-**Sources.** [Model](../science/model.md) · [Geometry proof](../science/geometry.md)
+**Sources.** [Model](../science/model.md) · [Geometry proof](../science/geometry.md#subtracting-a-collective-generator)
 
 ### M12 The complete sensing round
 
@@ -152,27 +152,27 @@ The first 12 milestones build one complete sensing round from a single calibrate
 
 ### M13 Subtracting a uniform field
 
-**Central question.** What happens if a vector $`x»$ is subtracted from every site generator?
+**Central question.** What happens if a vector $`x`$ is subtracted from every site generator?
 
-**Understanding target.** Relate this change to the invisible collective term $`x\cdot\sum_j\sigma_j/2»$ and explain why the local slopes are unchanged.
+**Understanding target.** Relate this change to the invisible collective term $`x\cdot\sum_j\sigma_j/2`$ and explain why the local slopes are unchanged.
 
 **Dependencies and story role.** Builds on M11 and begins the geometry argument with a physically interpretable subtraction.
 
-**Conceptual connection.** The shifted generators depend only on the differences $`h_j-x»$.
+**Conceptual connection.** The shifted generators depend only on the differences $`h_j-x`$.
 
-**Sources.** [Geometry proof](../science/geometry.md)
+**Sources.** [Geometry proof](../science/geometry.md#subtracting-a-collective-generator)
 
 ### M14 The geometric-median bound
 
 **Central question.** Which uniform shift gives the smallest residual spectral diameter?
 
-**Understanding target.** Derive $`L=\min_x\sum_j\lVert h_j-x\rVert»$ and the resulting $`L^2»$ local bound. Recognize the geometric median as a vector-space minimizer.
+**Understanding target.** Derive $`L=\min_x\sum_j\lVert h_j-x\rVert`$ and the resulting $`L^2`$ local bound. Recognize the geometric median as a vector-space minimizer.
 
 **Dependencies and story role.** Combines M10 and M13 to put the initial bound in a readily computed form.
 
 **Conceptual connection.** Vector force balance is an optimality condition for the median and is weaker than the antipodal criterion for attaining the bound.
 
-**Sources.** [Geometry proof](../science/geometry.md)
+**Sources.** [Geometry proof](../science/geometry.md#subtracting-a-collective-generator)
 
 ### M15 The extremal product branches
 
@@ -182,21 +182,21 @@ The first 12 milestones build one complete sensing round from a single calibrate
 
 **Dependencies and story role.** Uses the shifted spectrum of M14.
 
-**Conceptual connection.** The spacing $`L»$ fixes the fastest available relative phase. The free sites can change the branches' collective rotation signatures at no change in spacing.
+**Conceptual connection.** The spacing $`L`$ fixes the fastest available relative phase. The free sites can change the branches' collective rotation signatures at no change in spacing.
 
-**Sources.** [Geometry proof](../science/geometry.md)
+**Sources.** [Geometry proof](../science/geometry.md#why-equality-requires-antipodal-partners)
 
 ### M16 Collective rotation moments
 
 **Central question.** What does it mean for two probe branches to agree on the rotation algebra?
 
-**Understanding target.** Relate the expectation of every $`V^{\otimes N}»$ to equality of the branch restrictions to the full algebra. Describe the role of free-site states in these moments.
+**Understanding target.** Relate the expectation of every $`V^{\otimes N}`$ to equality of the branch restrictions to the full algebra. Describe the role of free-site states in these moments.
 
 **Dependencies and story role.** Uses M07, M09, and the branch structure in M15.
 
 **Conceptual connection.** Agreement depends on all group moments. Matching only the expectation of total spin can leave an invariant-measurement obstruction.
 
-**Sources.** [Geometry proof](../science/geometry.md) · [Review bridge](BARTLETT_RUDOLPH_SPEKKENS_BRIDGE.md)
+**Sources.** [Geometry proof](../science/geometry.md#why-equality-requires-antipodal-partners) · [Review bridge](BARTLETT_RUDOLPH_SPEKKENS_BRIDGE.md)
 
 ### M17 The norm-dual witness
 
@@ -208,7 +208,7 @@ The first 12 milestones build one complete sensing round from a single calibrate
 
 **Conceptual connection.** The bound tests all invariant measurements, including ones accompanied by a finite sensing ancilla.
 
-**Sources.** [Geometry proof](../science/geometry.md)
+**Sources.** [Geometry proof](../science/geometry.md#why-equality-requires-antipodal-partners)
 
 ### M18 Factorization counts unmatched directions
 
@@ -218,15 +218,15 @@ The first 12 milestones build one complete sensing round from a single calibrate
 
 **Dependencies and story role.** Combines M15–M17 with the product-state form of the extremal branches.
 
-**Conceptual connection.** Divisibility gives the necessity of $`z\ge u»$, where $`z»$ counts zero sites and $`u»$ counts residual directions left after pairing.
+**Conceptual connection.** Divisibility gives the necessity of $`z\ge u`$, where $`z`$ counts zero sites and $`u`$ counts residual directions left after pairing.
 
-**Sources.** [Geometry proof](../science/geometry.md)
+**Sources.** [Geometry proof](../science/geometry.md#why-equality-requires-antipodal-partners)
 
 ### M19 Repairing the array
 
 **Central question.** When can zero-residual sites provide all missing partners?
 
-**Understanding target.** Assign one zero-residual site to each unmatched direction. Determine the minimum number $`(u-z)_+»$ of additional median-vector slots required if the existing geometry is fixed.
+**Understanding target.** Assign one zero-residual site to each unmatched direction. Determine the minimum number $`(u-z)_+`$ of additional median-vector slots required if the existing geometry is fixed.
 
 **Dependencies and story role.** Uses M15 and M18 to turn the obstruction into a design rule.
 
@@ -244,7 +244,7 @@ The first 12 milestones build one complete sensing round from a single calibrate
 
 **Conceptual connection.** The phase gap becomes a signed detector slope. One global parity bit suffices.
 
-**Sources.** [Geometry proof](../science/geometry.md) · [Review bridge](BARTLETT_RUDOLPH_SPEKKENS_BRIDGE.md)
+**Sources.** [Geometry proof](../science/geometry.md#preparing-the-probe-and-reading-parity) · [Review bridge](BARTLETT_RUDOLPH_SPEKKENS_BRIDGE.md)
 
 ### M21 Fixed disjoint SWAPs
 
@@ -256,13 +256,13 @@ The first 12 milestones build one complete sensing round from a single calibrate
 
 **Conceptual connection.** A fixed disjoint matching forgets cross-pair orientation. The absolute bound over unrestricted invariant readouts can be larger.
 
-**Sources.** [Trine proof](../science/trine.md)
+**Sources.** [Trine proof](../science/trine.md#what-disjoint-pair-swap-measurements-can-achieve)
 
 ### M22 The equilateral trine
 
-**Central question.** What does the median criterion predict for three unit directions spaced $`120^\circ»$ apart?
+**Central question.** What does the median criterion predict for three unit directions spaced $`120^\circ`$ apart?
 
-**Understanding target.** Compute the median, total residual length, and unmatched-direction count. Compare the geometric bound $`9»$ with the disjoint-pair value $`3»$.
+**Understanding target.** Compute the median, total residual length, and unmatched-direction count. Compare the geometric bound $`9`$ with the disjoint-pair value $`3`$.
 
 **Dependencies and story role.** Applies M14, M18, and M21 to the smallest noncollinear witness studied here.
 
@@ -280,23 +280,23 @@ The first 12 milestones build one complete sensing round from a single calibrate
 
 **Conceptual connection.** A binary projector onto one nontrivial eigenspace uses the cycle structure without estimating an output spin axis.
 
-**Sources.** [Trine proof](../science/trine.md) · [Review bridge](BARTLETT_RUDOLPH_SPEKKENS_BRIDGE.md)
+**Sources.** [Trine proof](../science/trine.md#a-binary-cyclic-measurement-attains-the-bound) · [Review bridge](BARTLETT_RUDOLPH_SPEKKENS_BRIDGE.md)
 
 ### M24 A sharper trine upper bound
 
 **Central question.** How can the full rotation algebra improve the linear geometric bound?
 
-**Understanding target.** Locate the endpoint coupling inside the symmetric spin-3/2 sector and explain why subtracting it leaves a generator of norm $`\sqrt7/2»$.
+**Understanding target.** Locate the endpoint coupling inside the symmetric spin-3/2 sector and explain why subtracting it leaves a generator of norm $`\sqrt7/2`$.
 
 **Dependencies and story role.** Combines M11, M22, and M23 to get the sharp upper bound over all invariant effects.
 
 **Conceptual connection.** The allowed subtraction uses the full collective algebra. A uniform one-body field cannot produce this certificate.
 
-**Sources.** [Trine proof](../science/trine.md)
+**Sources.** [Trine proof](../science/trine.md#a-collective-subtraction-gives-the-upper-bound)
 
 ### M25 An attaining trine receiver
 
-**Central question.** Which probe and binary effect reach Fisher information $`7»$?
+**Central question.** Which probe and binary effect reach Fisher information $`7`$?
 
 **Understanding target.** Identify the two probe components in and outside the chosen cycle eigenspace. Relate the cross coupling to the nonzero slope of the balanced binary readout.
 
@@ -304,19 +304,19 @@ The first 12 milestones build one complete sensing round from a single calibrate
 
 **Conceptual connection.** The probe reaches the bound without a sensing ancilla. A readout implementation may use a local register to resolve the cycle eigenphase.
 
-**Sources.** [Trine proof](../science/trine.md)
+**Sources.** [Trine proof](../science/trine.md#a-binary-cyclic-measurement-attains-the-bound)
 
 ### M26 One independent rotation per trine
 
 **Central question.** How do coherent inputs combine information across separately rotated triples?
 
-**Understanding target.** Derive the $`7m^2»$ bound for $`m»$ groups by subtracting each group's invisible term. Connect the attaining coherent probe and parity of the local cycle bits.
+**Understanding target.** Derive the $`7m^2`$ bound for $`m`$ groups by subtracting each group's invisible term. Connect the attaining coherent probe and parity of the local cycle bits.
 
 **Dependencies and story role.** Extends M24–M25 using an independent output rotation for each complete group.
 
 **Conceptual connection.** Entangled preparation across groups adds signed phase slopes before the readout. The measurement on each group remains invariant under its own rotation.
 
-**Sources.** [Trine proof](../science/trine.md) · [Frame-lifetime analysis](../science/stability.md)
+**Sources.** [Trine proof](../science/trine.md#independently-rotated-triples) · [Frame-lifetime analysis](../science/stability.md)
 
 ### M27 One rotation shared across trines
 
@@ -328,7 +328,7 @@ The first 12 milestones build one complete sensing round from a single calibrate
 
 **Conceptual connection.** The common frame allows comparisons across triples, while finite repetition retains the same unmatched orientation pattern.
 
-**Sources.** [Geometry proof](../science/geometry.md) · [Frame-lifetime analysis](../science/stability.md)
+**Sources.** [Geometry proof](../science/geometry.md) · [Frame-lifetime analysis](../science/stability.md#the-finite-obstruction-and-extremal-branches)
 
 ### M28 Collective moments at large size
 
@@ -340,7 +340,7 @@ The first 12 milestones build one complete sensing round from a single calibrate
 
 **Conceptual connection.** The rotation algebra still detects a difference for every finite array. The proof bounds the size of that difference.
 
-**Sources.** [Frame-lifetime analysis](../science/stability.md) · [Review bridge](BARTLETT_RUDOLPH_SPEKKENS_BRIDGE.md)
+**Sources.** [Frame-lifetime analysis](../science/stability.md#bounding-the-distinguishability-of-the-spin-marginals) · [Review bridge](BARTLETT_RUDOLPH_SPEKKENS_BRIDGE.md)
 
 ### M29 Recovering the leading coefficient
 
@@ -352,13 +352,13 @@ The first 12 milestones build one complete sensing round from a single calibrate
 
 **Conceptual connection.** A recovered leading coefficient is an asymptotic statement about optimized readout, while the finite-size obstruction remains exact.
 
-**Sources.** [Frame-lifetime analysis](../science/stability.md)
+**Sources.** [Frame-lifetime analysis](../science/stability.md#converting-the-indistinguishability-into-signed-information)
 
 ### M30 Geometry, readout, and frame lifetime
 
 **Central question.** Which part of the sensitivity claim changes when the sensor geometry or the output-frame lifetime changes?
 
-**Understanding target.** Explain the attainable-median criterion, the $`3,7,9»$ trine comparison, and the independent versus shared output-rotation laws with their different leading coefficients.
+**Understanding target.** Explain the attainable-median criterion, the $`3,7,9`$ trine comparison, and the independent versus shared output-rotation laws with their different leading coefficients.
 
 **Dependencies and story role.** Synthesizes M13–M29 and the resource contract from M12.
 
