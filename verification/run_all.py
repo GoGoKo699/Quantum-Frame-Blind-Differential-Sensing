@@ -4,6 +4,8 @@ from itertools import combinations
 
 import numpy as np
 
+from shared_trine_pair import even_amplitude, field, main as verify_shared_trine_pair
+
 
 ATOL = 2e-12
 PAULIS = np.array(
@@ -222,6 +224,56 @@ def check_geometric_examples():
     check_paired_median(axes, np.zeros(3), np.vstack([TRINE, -TRINE]), [(0, 3), (1, 4), (2, 5)], 3)
 
 
+def check_shared_frame_pair(frames):
+    axes = np.vstack([TRINE, TRINE])
+    hamiltonian = generator(axes)
+    identity = np.eye(len(hamiltonian))
+    collective = [generator(np.tile(axis, (6, 1))) for axis in np.eye(3)]
+    j_squared = sum(component @ component for component in collective)
+    j_plus = collective[0] + 1j * collective[1]
+    j_plus_cubed = np.linalg.matrix_power(j_plus, 3)
+
+    def spin_projector(spin):
+        result = identity
+        for other in range(4):
+            if other != spin:
+                value = other * (other + 1)
+                result = result @ (j_squared - value * identity) / (spin * (spin + 1) - value)
+        return result
+
+    cycle = permutation((2, 0, 1, 5, 3, 4))
+    trivial_cycle = (identity + cycle + cycle @ cycle) / 3
+    projector = spin_projector(3) + spin_projector(1) @ (identity - trivial_cycle)
+    assert_close(projector @ projector, projector)
+    assert_close(projector.conj().T, projector)
+
+    subtraction = 29 / 264 * spin_projector(2) @ (j_plus_cubed + j_plus_cubed.conj().T)
+    centered = hamiltonian - subtraction
+    radius = np.sqrt(33) / 2
+    assert_close(np.linalg.norm(centered, ord=2), radius)
+    assert_close(subtraction @ projector, projector @ subtraction)
+    even = []
+    for index in range(64):
+        slots = [(index >> (5 - slot)) & 1 for slot in range(6)]
+        counts = tuple(slots[axis] + slots[axis + 3] for axis in range(3))
+        even.append(complex(field.to_sympy(even_amplitude(counts))))
+    even = np.asarray(even)
+    odd = centered @ even / radius
+    assert_close(projector @ even, even)
+    assert_close(projector @ odd, 0)
+    probe = (even + 1j * odd) / np.sqrt(58)
+    assert_close(np.linalg.norm(probe), 1)
+    assert_close(signed_binary_fisher(probe, hamiltonian, projector), [0.5, radius, 33])
+
+    for angle in (-2e-5, 2e-5):
+        signal = tensor_product(rotation(axis, angle) for axis in axes)
+        unrotated = probability(signal @ probe, projector)
+        assert (unrotated - 0.5) * angle > 0
+        for frame in frames:
+            rotated = tensor_product([frame] * 6)
+            assert_close(probability(rotated @ signal @ probe, projector), unrotated)
+
+
 def main():
     hamiltonian, projector = check_trine_matrices()
     print("PASS trine Fourier sectors and pair-only benchmark")
@@ -231,6 +283,9 @@ def main():
     print("PASS signed trine Fisher information and frame-invariant probabilities")
     check_independent_frames(hamiltonian, projector, u, v, frames)
     print("PASS parity readout for independently rotated triples")
+    verify_shared_trine_pair()
+    check_shared_frame_pair(frames)
+    print("PASS full six-spin probabilities, signed slope and common-rotation invariance")
     check_geometric_examples()
     print("PASS median-width saturation with antipodal pairs and sheltered spins")
 

@@ -2,7 +2,7 @@
 
 Repeat the same array $`m`$ times and expose all copies in parallel to the same scalar $`\theta`$. Compare two receivers. One has a collective rotation shared across the entire array. The other has an arbitrary common rotation within each copy, with a separate rotation for each copy. The probability law must satisfy the appropriate invariance in either case. Entangled preparation is allowed across copies in both comparisons.
 
-For the equilateral trine, the [fresh-rotation optimum](trine.md) is $`7m^2`$. We show here that the one-rotation optimum is strictly below $`9m^2`$ at every finite $`m`$, but differs from $`9m^2`$ by at most $`O(m^{3/2})`$ as $`m`$ grows. This upper estimate on the deficit is not a sharp rate claim.
+For the equilateral trine, the [fresh-rotation optimum](trine.md) is $`7m^2`$. The [exact two-trine comparison](shared_trine_pair.md) gives 33 with one shared frame and 28 with separate frames. We show here that the one-rotation optimum is strictly below $`9m^2`$ at every finite $`m`$, but differs from $`9m^2`$ by at most $`O(m^{3/2})`$ as $`m`$ grows. This upper estimate on the deficit is not a sharp rate claim.
 
 ## The finite obstruction and extremal branches
 
