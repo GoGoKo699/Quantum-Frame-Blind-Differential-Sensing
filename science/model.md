@@ -29,6 +29,7 @@ The spin decomposition behind the algebra is $`\bigoplus_J \mathcal V_J\otimes\m
 | Arbitrary fixed array | The geometric-median upper bound is attained exactly when there are enough median-vector sites to pair with every unmatched residual direction. The converse allows arbitrary bypass ancillas. |
 | Three unit directions at 120° | The geometric bound is 9. The optimal independent-of-frame readout gives 7 and the best disjoint matching of pair SWAPs gives 3. Three extra sites with zero generator suffice and are required to reach 9 by this padding. |
 | Several equilateral triples, fresh rotation on each triple | With $`m`$ triples, the optimum is $`7m^2`$ when even the preparation can entangle across triples. Each readout remains local to one triple apart from a classical parity. |
+| Two equilateral trines, one shared rotation | The [exact optimum](shared_trine_pair.md) is 33 versus 28 for separate rotations. An attaining binary spin-and-cycle readout uses the six sensing spins. |
 | Repeated equilateral profile, one rotation for all triples | The information is strictly below $`9m^2`$ at every finite $`m`$ and approaches that coefficient as $`m`$ grows. The proof charges the spins used to carry an internal flag. |
 
 See the [geometry theorem](geometry.md), [three-spin receiver](trine.md), and [frame stability](stability.md) for assumptions, derivations and implementation details.

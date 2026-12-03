@@ -9,6 +9,7 @@ Three unit sensing directions spaced 120° apart sum to zero but have no opposit
 | General fixed array | At most $`L^2`$, where $`L=\min_x\sum_j\lVert h_j-x\rVert`$. Equality has an exact [pairing criterion](science/geometry.md). |
 | One equilateral triple | 7 with a cyclic readout, or 3 with the best disjoint pair readout |
 | $`m`$ triples, separate unknown rotations | $`7m^2`$ with joint preparation and a parity of triple readouts |
+| Two triples, one shared unknown rotation | 33 with a total-spin and cycle-phase readout, versus 28 for two separate rotations |
 | $`m`$ triples, one shared unknown rotation | Strictly below $`9m^2`$ for every finite $`m`$, with leading coefficient 9 |
 
 The score is signed, local Fisher information at zero signal. The transmitter knows the site generators and can prepare an entangled state. Each sensor undergoes one forward call. The receiver's outcome law is independent of the output rotation. The attaining measurements at the working point have two positive outcome probabilities.
@@ -21,6 +22,10 @@ The score is signed, local Fisher information at zero signal. The transmitter kn
 
 The [geometry theorem](science/geometry.md) also gives the exact sensor cost of reaching the geometric bound. For the equilateral triple, add three sheltered spins that undergo the same receiver rotation. Pair each sheltered spin with a sensing spin and read SWAP parity to attain 9.
 
+## Reuse one frame across two trines
+
+With six sensing calls, one common rotation allows a joint binary receiver to achieve Fisher information **33**. Prepare the [six-spin probe](science/shared_trine_pair.md#a-spin-and-cycle-measurement-reaches-the-bound) with the same three axes repeated. At the receiver, measure total spin and check the simultaneous cycle phase in the spin-one sector. The output is one bit with a nonzero signed slope at the origin. An exact spectral bound excludes any higher value, even with a bypass ancilla.
+
 ## Read the science
 
 | Question | Account |
@@ -28,6 +33,7 @@ The [geometry theorem](science/geometry.md) also gives the exact sensor cost of 
 | What is calibrated and what does the receiver know? | [Model and resource accounting](science/model.md) |
 | When is the upper bound attainable? | [Geometry and the saturation proof](science/geometry.md) |
 | Why does cycling three spins improve on pairs? | [Exact trine optimum and implementation](science/trine.md) |
+| What does a common frame buy at six spins? | [Exact bound and binary receiver](science/shared_trine_pair.md) |
 | How long must the frame remain stable to recover sensitivity? | [Shared and refreshed rotations](science/stability.md) |
 | Which ideas come from earlier work? | [Related work](references/RELATED_WORK.md) |
 

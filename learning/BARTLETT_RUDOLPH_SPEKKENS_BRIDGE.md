@@ -34,6 +34,8 @@ The geometric median can be chosen as the midpoint, so the residual lengths sum 
 
 For three unit directions in a plane at angles $`0`$, $`2\pi/3`$, and $`4\pi/3`$, the median is zero and $`L=3`$. The directions balance as vectors, yet none has an antipodal partner. The largest possible local Fisher information is $`7`$. The [trine proof](../science/trine.md) gives the optimizing input and a binary readout of one eigenspace of the three-cycle. It also shows exactly where the two other numbers arise. A disjoint SWAP readout can keep only one pair, giving $`3`$, while the geometric upper bound is $`9`$.
 
+The [six-spin experiment](../science/shared_trine_pair.md) combines measurements of total spin and cycle phase. Both concern the receiver's invariant algebra, so their joint measurement is frame independent. Compare its Fisher information of 33 with 28 when two trines are independently rotated.
+
 The [frame-lifetime analysis](../science/stability.md) tracks what happens when trines are repeated. Independent rotations on the groups leave an exact loss in the leading coefficient. A single rotation shared across the entire array leaves a strict finite gap, while the leading normalized Fisher information approaches the geometric bound. The project proves these sensing statements using moment matching, operator-norm bounds, and collective readout. The review's noiseless subsystems motivate the symmetry analysis.
 
 Continue to the [milestone map](MILESTONES.md).

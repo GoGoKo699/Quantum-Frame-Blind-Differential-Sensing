@@ -322,13 +322,13 @@ The first 12 milestones build one complete sensing round from a single calibrate
 
 **Central question.** Why does sharing one rotation enlarge the useful invariant algebra while leaving a strict finite gap?
 
-**Understanding target.** Distinguish invariance under one rotation from invariance under an independently chosen rotation per group. Apply the unmatched-direction count to the repeated profile.
+**Understanding target.** Explain how the joint total-spin and cycle-phase receiver raises the two-trine optimum from 28 to 33. Apply the unmatched-direction count to explain the residual gap to 36.
 
 **Dependencies and story role.** Compares M18 and M26 under the two possible output actions.
 
-**Conceptual connection.** The common frame allows comparisons across triples, while finite repetition retains the same unmatched orientation pattern.
+**Conceptual connection.** The joint measurement reads a permutation relationship across all six slots. The single collective subtraction bounds the remaining signal slope, while finite repetition retains the unmatched orientation pattern.
 
-**Sources.** [Geometry proof](../science/geometry.md) · [Frame-lifetime analysis](../science/stability.md#the-finite-obstruction-and-extremal-branches)
+**Sources.** [Six-spin receiver and exact spectral bound](../science/shared_trine_pair.md) · [Geometry proof](../science/geometry.md) · [Frame-lifetime analysis](../science/stability.md#the-finite-obstruction-and-extremal-branches)
 
 ### M28 Collective moments at large size
 
@@ -358,10 +358,10 @@ The first 12 milestones build one complete sensing round from a single calibrate
 
 **Central question.** Which part of the sensitivity claim changes when the sensor geometry or the output-frame lifetime changes?
 
-**Understanding target.** Explain the attainable-median criterion, the $`3,7,9`$ trine comparison, and the independent versus shared output-rotation laws with their different leading coefficients.
+**Understanding target.** Explain the attainable-median criterion, the $`3,7,9`$ trine comparison, the exact six-spin comparison, and the independent versus shared output-rotation laws with their different leading coefficients.
 
 **Dependencies and story role.** Synthesizes M13–M29 and the resource contract from M12.
 
 **Conceptual connection.** The generator sets the available phase, the invariant algebra sets which phase can be measured, and the rotation pattern sets how the two scale together.
 
-**Sources.** [Model](../science/model.md) · [Geometry proof](../science/geometry.md) · [Trine proof](../science/trine.md) · [Frame-lifetime analysis](../science/stability.md)
+**Sources.** [Model](../science/model.md) · [Geometry proof](../science/geometry.md) · [Trine proof](../science/trine.md) · [Six-spin receiver](../science/shared_trine_pair.md) · [Frame-lifetime analysis](../science/stability.md)
